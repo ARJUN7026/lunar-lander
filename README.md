@@ -13,5 +13,5 @@ Arrow keys / WASD. Press **P** to pause and **R** to restart. Your best score is
 ## Project
 
 - Game type: Guide a lander across a rough moon while avoiding falling debris.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
